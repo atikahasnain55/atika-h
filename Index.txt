@@ -147,7 +147,7 @@ footer{text-align:center;padding:2rem 1rem;background:var(--petal);font-weight:6
   <h2 class="reveal">Experience</h2>
   <ul class="timeline reveal">
     <li><h3>Starbucks Employee</h3><p class="tag">Kroger · 2024-2025</p><p>Helped me develop problem-solving, communication, and multitasking skills in a fast-paced environment. It also gave me firsthand experience with customer behavior, daily operations, and how businesses function, strengthening my interest in business analytics and process improvement..</p></li>
-    <li><h3>Life-Cafe Service Associate</h3><p class="tag">Lifetime Fitness · Dates</p><p>Helped me develop customer relationship, communication, and problem-solving skills while navigating a fast-paced service environment. It also gave me insight into customer experience, business operations, and how organizations manage day-to-day services..</p></li>
+    <li><h3>Life-Cafe Service Associate</h3><p class="tag">Lifetime Fitness · 2025</p><p>Helped me develop customer relationship, communication, and problem-solving skills while navigating a fast-paced service environment. It also gave me insight into customer experience, business operations, and how organizations manage day-to-day services..</p></li>
   </ul>
 </section>
  
