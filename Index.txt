@@ -107,7 +107,7 @@ footer{text-align:center;padding:2rem 1rem;background:var(--petal);font-weight:6
     <div class="typed" id="typed" aria-live="off"></div>
     <p>I'm a Managment Information Systems student at Baylor University interested in data analytics, business analysis, and the intersection of business and technology, with aspirations to pursue a career in data analysis or consulting. Lets look around!</p>
     <a class="btn solid" href="#projects">See my work</a>
-    <a class="btn line" href="Atika.Chowdhury.Resume.pdf" download>Download Atika.Chowdhury.Resume</a>
+    <a class="btn line" href="Atika.Chowdhury.Resume.pdf" download>Download resume</a>
   </div>
   <!-- Replace the flower with your photo: add style="background-image:url(photo.jpg)" and delete the emoji -->
   <div class="photo" role="img" aria-label="Portrait of Atika Hasnain">photo.jpg</div>
